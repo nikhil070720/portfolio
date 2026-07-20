@@ -7,8 +7,8 @@ export default function Projects() {
   description:
     "A modern portfolio website built using Next.js and Tailwind CSS.",
   tech: "Next.js • React • Tailwind CSS",
-  github: "#",
-  live: "#",
+ github: "https://github.com/nikhil070720/portfolio",
+live: "https://portfolio-iccy0evwx-nikhil70721.vercel.app/",
 },
     {
   title: "Weather App",
@@ -32,11 +32,12 @@ export default function Projects() {
 
   return (
     <section
-      id="projects"
-      className="min-h-screen bg-gray-900 px-6 py-20 text-white"
-    >
+  id="projects"
+  data-aos="fade-left"
+  className="min-h-screen bg-gray-900 px-6 py-20 text-white"
+>
       <div className="mx-auto max-w-6xl">
-        <h2 className="mb-12 text-center text-4xl font-bold">
+       <h2 className="mb-12 bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-center text-4xl font-bold text-transparent md:text-5xl">
           My Projects
         </h2>
 
@@ -44,7 +45,7 @@ export default function Projects() {
           {projects.map((project) => (
             <div
               key={project.title}
-              className="rounded-xl border border-gray-700 bg-gray-950 p-6 transition hover:-translate-y-2 hover:border-blue-500"
+            className="rounded-xl border border-gray-700 bg-gray-950 p-6 shadow-lg transition duration-300 hover:-translate-y-2 hover:border-blue-500 hover:shadow-blue-500/30" 
             >
              <Image
   src={project.image}
@@ -68,14 +69,19 @@ export default function Projects() {
 
               <div className="mt-6 flex gap-4">
                 <a
-                  href={project.live}
-                  className="rounded-lg bg-blue-600 px-4 py-2 hover:bg-blue-700"
-                >
-                  Live Demo
-                </a>
+  href={project.live}
+  target="_blank"
+  rel="noopener noreferrer"
+  className="rounded-lg bg-blue-600 px-4 py-2 hover:bg-blue-700"
+>
+  Live Demo
+</a>
+            
 
                 <a
                   href={project.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="rounded-lg border border-white px-4 py-2 hover:bg-white hover:text-black"
                 >
                   GitHub
