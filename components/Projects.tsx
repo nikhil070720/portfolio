@@ -8,7 +8,7 @@ export default function Projects() {
     "A modern portfolio website built using Next.js and Tailwind CSS.",
   tech: "Next.js • React • Tailwind CSS",
  github: "https://github.com/nikhil070720/portfolio",
-live: "https://portfolio-iccy0evwx-nikhil70721.vercel.app/",
+live: "https://portfolio-glflget2q-nikhil70721.vercel.app",
 },
     {
   title: "Weather App",
